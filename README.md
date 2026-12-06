@@ -15,6 +15,8 @@
 
 </div>
 
+> **Team project.** This is my fork of [`uzairsabir1/KASSOW`](https://github.com/uzairsabir1/KASSOW). My part: the YOLO11 and RealSense perception pipeline, 2D to 3D localisation, ROS2 integration and the SAC experiments in MuJoCo (see *My contribution* at the end). Reported reach errors are from simulation, not the real arm.
+
 ---
 
 ## Overview
